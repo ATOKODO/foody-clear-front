@@ -56,6 +56,7 @@ export default defineConfig({
         { text: 'Units and nutrition', link: '/reference/units-nutrition' },
         { text: 'Product JSON format', link: '/reference/product-json' },
         { text: 'HTTP API', link: '/reference/api' },
+        { text: 'MCP agent setup', link: '/reference/mcp' },
         { text: 'Configuration', link: '/reference/configuration' },
         { text: 'Glossary', link: '/reference/glossary' },
       ] },

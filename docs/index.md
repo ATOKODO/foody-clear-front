@@ -38,6 +38,7 @@ features:
 | See every feature | [Feature and route reference](./reference/features.md) |
 | Install on a phone or scan a barcode | [Mobile guide](./user-guide/mobile.md) · [Barcode lookup](./user-guide/barcode.md) |
 | Configure or integrate the backend | [Configuration](./reference/configuration.md) · [HTTP API](./reference/api.md) |
+| Connect a local AI agent | [MCP agent setup](./reference/mcp.md) |
 | Resolve a problem | [Troubleshooting](./troubleshooting.md) |
 | Develop or test the app | [Architecture](./development/architecture.md) · [Testing](./development/testing.md) · [Storybook](./development/storybook.md) |
 

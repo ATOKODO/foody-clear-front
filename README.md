@@ -26,7 +26,7 @@ This repository contains **the Angular frontend and its documentation** for Food
 
 ## Documentation
 
-The [English documentation](docs/index.md) includes installation, a first-use walkthrough, guides for every feature, the HTTP API, configuration, Docker/HTTPS deployment, backups and troubleshooting.
+The [English documentation](docs/index.md) includes installation, a first-use walkthrough, guides for every feature, the HTTP API, [MCP agent setup](docs/reference/mcp.md), configuration, Docker/HTTPS deployment, backups and troubleshooting.
 
 Run its VitePress site independently of the application:
 

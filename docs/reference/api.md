@@ -4,6 +4,8 @@ This reference lists the backend controller routes for the current release. The 
 
 Requests with a body use `Content-Type: application/json`. IDs in these paths refer to backend records. This API has no account/login flow or generated Swagger site in the current bootstrap.
 
+To connect an agent that supports the Model Context Protocol, see [MCP agent setup](./mcp.md).
+
 ## CRUD resources
 
 Each resource below supports `GET /resource`, `GET /resource/:id`, `POST /resource`, `PATCH /resource/:id` and `DELETE /resource/:id`.
@@ -11,8 +13,8 @@ Each resource below supports `GET /resource`, `GET /resource/:id`, `POST /resour
 | Resource | Create-body essentials | Guide |
 | --- | --- | --- |
 | `/product` | `name`, `unitType`, `quantityPerUnit`, `quantityUnit`; optional relation IDs and nutrition | [Catalog](../user-guide/catalog.md) |
-| `/category` | `name` | [Catalog](../user-guide/catalog.md) |
-| `/generic-product` | `name` | [Catalog](../user-guide/catalog.md) |
+| `/category` | `name`, `warnBeforeDays`, `recentlyExpiredDays`, `minQuantity` | [Catalog](../user-guide/catalog.md) |
+| `/generic-product` | `name`, `minQuantityUnit`, `minQuantityMetric` | [Catalog](../user-guide/catalog.md) |
 | `/tag` | `name` | [Catalog](../user-guide/catalog.md) |
 | `/inventory` | `name`, optional products | [Inventories](../user-guide/inventories.md) |
 | `/shopping-list` | `name`, optional items | [Shopping](../user-guide/shopping-lists.md) |
